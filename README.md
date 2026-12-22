@@ -1004,6 +1004,9 @@ manipulation, navigation, humanoids, and the data and simulators behind them.
 - **WebArena: A Realistic Web Environment for Building Autonomous Agents**  
   [![Bench](https://img.shields.io/badge/-Bench-B9A3E3?style=flat)](#-e-benchmarks) [![Paper](https://img.shields.io/badge/-Paper-E58A8F?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2307.13854) [![Code](https://img.shields.io/github/stars/web-arena-x/webarena?style=flat-square&logo=github&label=Code&color=B7CADB)](https://github.com/web-arena-x/webarena) [![Project](https://img.shields.io/badge/-Project-9AC7E8?logo=googlechrome&logoColor=white&style=flat-square)](https://webarena.dev/og/)
 
+- **Interactive Visual Gym: Evaluating Visual Assistants with Simulated Human Users in Interactive Worlds**  
+  [![Bench](https://img.shields.io/badge/-Bench-B9A3E3?style=flat)](#-e-benchmarks) [![Paper](https://img.shields.io/badge/-Paper-E58A8F?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.08286) [![Code](https://img.shields.io/github/stars/SalesforceAIResearch/Interactive-Visual-Gym?style=flat-square&logo=github&label=Code&color=B7CADB)](https://github.com/SalesforceAIResearch/Interactive-Visual-Gym) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Benchmark-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/datasets/michaelzch001/IVG-Bench)
+
 #### Generation
 
 - **RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?**  
