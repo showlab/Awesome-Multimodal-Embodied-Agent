@@ -150,6 +150,9 @@ Foundation-model-driven agents that couple multimodal perception and reasoning t
 sensing and physical action in a closed loop — VLAs, LLM/VLM planners and critics for robots,
 language-conditioned robot world models, and embodied memory.
 
+- **StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents**  
+  [![MMEA](https://img.shields.io/badge/-MMEA-A8DDA8?style=flat-square)](#-b-multimodal-embodied-agents) [![Paper](https://img.shields.io/badge/-Paper-E58A8F?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.37232) [![Code](https://img.shields.io/github/stars/mikamikasuki/StreamingRUA?style=flat-square&logo=github&label=Code&color=B7CADB)](https://github.com/mikamikasuki/StreamingRUA)
+
 - **A Simple Yet Effective Agent for Open-World Aerial Object Search**  
   [![MMEA](https://img.shields.io/badge/-MMEA-A8DDA8?style=flat-square)](#-b-multimodal-embodied-agents) [![Paper](https://img.shields.io/badge/-Paper-E58A8F?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.34115) [![Code](https://img.shields.io/github/stars/beilu-zhuma/SimpleUAV?style=flat-square&logo=github&label=Code&color=B7CADB)](https://github.com/beilu-zhuma/SimpleUAV)
 
