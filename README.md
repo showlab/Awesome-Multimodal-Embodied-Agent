@@ -933,6 +933,9 @@ manipulation, navigation, humanoids, and the data and simulators behind them.
 
 #### Real
 
+- **WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?**  
+  [![Bench](https://img.shields.io/badge/-Bench-B9A3E3?style=flat-square)](#-e-benchmarks) [![Paper](https://img.shields.io/badge/-Paper-E58A8F?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.40532) [![Code](https://img.shields.io/github/stars/worldEngineDev/WEDex-Harness?style=flat-square&logo=github&label=Code&color=B7CADB)](https://github.com/worldEngineDev/WEDex-Harness) [![Project](https://img.shields.io/badge/-Project-9AC7E8?logo=googlechrome&logoColor=white&style=flat-square)](https://worldengine.ai/wedex/)
+
 - **PLanAR: Planning-Language-Grounded Agentic Reasoning for Robot Manipulation**  
   [![Bench](https://img.shields.io/badge/-Bench-B9A3E3?style=flat)](#-e-benchmarks) [![Paper](https://img.shields.io/badge/-Paper-E58A8F?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2602.01662) [![Project](https://img.shields.io/badge/-Project-9AC7E8?logo=googlechrome&logoColor=white&style=flat-square)](https://planar-robot.github.io/)
 
